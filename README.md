@@ -6,11 +6,11 @@
 
 [Сценарии](#сценарии-и-режимы) · [Скриншоты](#скриншоты) · [Загрузки](../../releases) · [Сообщить об ошибке](../../issues)
 
-## Скачать пробную версию 0.1.0
+## Скачать версию 0.1.1
 
 | Windows x64 | Android | Подробнее |
 | --- | --- | --- |
-| [Скачать установщик](https://github.com/Ramixy/Rubezh/releases/download/v0.1.0-preview/Rubezh-Setup.exe) | [Скачать APK](https://github.com/Ramixy/Rubezh/releases/download/v0.1.0-preview/Rubezh.apk) | [Инструкция](#установка) · [Описание выпуска](https://github.com/Ramixy/Rubezh/releases/tag/v0.1.0-preview) · [SHA-256](https://github.com/Ramixy/Rubezh/releases/download/v0.1.0-preview/SHA256SUMS.txt) |
+| [Скачать установщик](https://github.com/Ramixy/Rubezh/releases/download/v0.1.1/Rubezh-Setup.exe) | [Скачать APK](https://github.com/Ramixy/Rubezh/releases/download/v0.1.1/Rubezh.apk) | [Инструкция](#установка) · [Описание выпуска](https://github.com/Ramixy/Rubezh/releases/tag/v0.1.1) · [SHA-256](https://github.com/Ramixy/Rubezh/releases/download/v0.1.1/SHA256SUMS.txt) |
 
 ![Подготовка учебного налёта на игровой карте](map-overview.png)
 
@@ -65,7 +65,7 @@
 
 ### Windows x64
 
-1. Скачай [Rubezh-Setup.exe](https://github.com/Ramixy/Rubezh/releases/download/v0.1.0-preview/Rubezh-Setup.exe).
+1. Скачай [Rubezh-Setup.exe](https://github.com/Ramixy/Rubezh/releases/download/v0.1.1/Rubezh-Setup.exe).
 2. Открой файл из папки «Загрузки» и пройди шаги установщика.
 3. Запусти «Рубеж» через меню «Пуск». Для первого боя выбери «Налёт» → «Учебные стрельбы».
 
@@ -73,16 +73,17 @@
 
 ### Android
 
-1. Скачай [Rubezh.apk](https://github.com/Ramixy/Rubezh/releases/download/v0.1.0-preview/Rubezh.apk) на телефон.
+1. Скачай [Rubezh.apk](https://github.com/Ramixy/Rubezh/releases/download/v0.1.1/Rubezh.apk) на телефон.
 2. Открой скачанный APK. Если Android запросит разрешение на установку для браузера или файлового менеджера, выдай его этому приложению и вернись к установке.
 3. Нажми «Установить», затем «Открыть». После установки разрешение можно отключить.
 
-Это пробная версия. Часть техники отображается упрощёнными макетами. APK на физическом телефоне ещё не проверялся.
+Модели входят в установщик. Для части техники используются альтернативные модели. Если реальная карта не загрузится, включится вымышленная местность. APK на физическом телефоне ещё не проверялся.
 
 ## Обратная связь
 
 Баги и идеи можно оставить в [Issues](../../issues). Для отчёта об ошибке укажи платформу, режим игры и шаги, по которым её можно повторить. Для сетевой проблемы укажи, подключались ли игроки из одной сети. Пароли комнат и адреса приглашений публиковать не нужно.
 
 *Карта использует OpenFreeMap, OpenMapTiles и данные OpenStreetMap.*
+
 
 
